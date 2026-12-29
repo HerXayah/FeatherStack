@@ -3,7 +3,6 @@ services:
       image: foxxmd/multi-scrobbler:latest
       container_name: multiscrobbler
       restart: unless-stopped
-      entrypoint: /init
       working_dir: /app
       volumes:
          - /opt/multiscrobbler/config:/config
@@ -13,7 +12,6 @@ services:
          - TZ=Europe/Berlin
          - PATH=/lsiopy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
          - HOME=/root
-         - MALOJA_FORCE_PASSWORD=
          - CONFIG_DIR=/config
          - NODE_ENV=production
          - IS_DOCKER=true
