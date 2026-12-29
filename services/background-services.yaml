@@ -14,7 +14,7 @@ services:
          - TZ=Europe/Berlin
          - PATH=/lsiopy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
          - HOME=/root
-         - MALOJA_FORCE_PASSWORD=""
+         - MALOJA_FORCE_PASSWORD=
          - CONFIG_DIR=/config
          - NODE_ENV=production
          - IS_DOCKER=true
