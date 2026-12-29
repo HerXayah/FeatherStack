@@ -13,15 +13,15 @@ services:
          - TZ=Europe/Berlin
          - PATH=/lsiopy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
          - HOME=/root
-         - TERM=xterm
-         - S6_CMD_WAIT_FOR_SERVICES_MAXTIME=0
-         - S6_VERBOSITY=1
-         - S6_STAGE2_HOOK=/docker-mods
-         - VIRTUAL_ENV=/lsiopy
+         #- TERM=xterm
+         #- S6_CMD_WAIT_FOR_SERVICES_MAXTIME=0
+         #- S6_VERBOSITY=1
+         #- S6_STAGE2_HOOK=/docker-mods
+         #- VIRTUAL_ENV=/lsiopy
          - CONFIG_DIR=/config
          - NODE_ENV=production
          - IS_DOCKER=true
-         - PORT=9087
+         #- PORT=9087
       labels:
          - 'traefik.enable=true'
          - 'traefik.http.routers.multiscrobbler.entrypoints=http'
