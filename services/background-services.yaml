@@ -9,7 +9,6 @@ services:
          - /opt/multiscrobbler/config:/config
       environment:
          - PUID=1000
-         -
          - PGID=1000
          - TZ=Europe/Berlin
          - PATH=/lsiopy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
