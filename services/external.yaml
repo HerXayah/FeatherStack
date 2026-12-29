@@ -25,12 +25,13 @@ services:
          - DOMAIN2_ACME_DNS_PROVIDER=cloudflare
          - DOMAIN2_PROXIED=TRUE
 
-   crowdsec-cloudflare-bouncer:
-      image: crowdsecurity/cloudflare-bouncer:latest
-      container_name: crowdsec-cloudflare-bouncer
-      restart: unless-stopped
-      volumes:
-         - /var/run/docker.sock:/var/run/docker.sock:ro
-         - /etc/localtime:/etc/localtime:ro
-         - /opt/CFBouncer/crowdsec-cloudflare-bouncer.yaml:/etc/crowdsec/bouncers/crowdsec-cloudflare-bouncer.yaml:ro
-         - /var/log/crowdsec-cloudflare-bouncer:/var/log/
+#  crowdsec-cloudflare-bouncer:
+#     image: crowdsecurity/cloudflare-bouncer:latest
+#     container_name: crowdsec-cloudflare-bouncer
+#     restart: unless-stopped
+#     volumes:
+#        - /var/run/docker.sock:/var/run/docker.sock:ro
+#        - /etc/localtime:/etc/localtime:ro
+#        - /opt/CFBouncer/crowdsec-cloudflare-bouncer.yaml:/etc/crowdsec/bouncers/crowdsec-cloudflare-bouncer.yaml:ro
+#        - /var/log/crowdsec-cloudflare-bouncer:/var/log/
+#
